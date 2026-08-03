@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una página especial dedicada a Carolyna, para recordarle lo increíble y hermosa que es.">
+  <title>Para ti, Carolyna ✨</title>
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Favicon (emoji heart) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>">
+</head>
+<body>
+
+  <!-- ============================================ -->
+  <!-- Floating Particles Background                -->
+  <!-- ============================================ -->
+  <div class="particles-container" id="particles" aria-hidden="true"></div>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Hero                                -->
+  <!-- ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Decorative Blobs -->
+    <div class="blob blob-1" aria-hidden="true"></div>
+    <div class="blob blob-2" aria-hidden="true"></div>
+    <div class="blob blob-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-emoji" aria-hidden="true">🌸</div>
+
+      <h1 class="hero-title fade-in">
+        ¡Hola, <span class="highlight">Carolyna!</span><br>
+        Esta página es solo para ti
+      </h1>
+
+      <p class="hero-subtitle fade-in stagger-2">
+        Porque alguien tan increíble merece que se lo recuerden todos los días ✨
+      </p>
+
+      <button class="hero-cta fade-in stagger-3" onclick="scrollToSection('qualities')" aria-label="Descubre por qué eres especial">
+        Descubre por qué
+        <span class="arrow" aria-hidden="true">↓</span>
+      </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Qualities - Lo que te hace única    -->
+  <!-- ============================================ -->
+  <section class="qualities" id="qualities">
+    <div class="section-header fade-in">
+      <span class="section-label">Lo especial de ti</span>
+      <h2 class="section-title">Lo que te hace única</h2>
+      <p class="section-subtitle">Hay tantas razones por las que eres increíble, aquí van solo algunas...</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Card 1: Tu Sonrisa -->
+      <article class="quality-card fade-in-scale stagger-1">
+        <div class="card-icon" aria-hidden="true">😊</div>
+        <h3 class="card-title">Tu Sonrisa</h3>
+        <p class="card-text">
+          Tienes la capacidad de iluminar cualquier lugar al que llegas, Carolyna. 
+          Tu sonrisa es de esas que contagian alegría y hacen que todo se sienta mejor.
+        </p>
+      </article>
+
+      <!-- Card 2: Tu Corazón -->
+      <article class="quality-card fade-in-scale stagger-2">
+        <div class="card-icon" aria-hidden="true">💗</div>
+        <h3 class="card-title">Tu Corazón</h3>
+        <p class="card-text">
+          Eres una de las personas más amables, empáticas y sinceras que conozco. 
+          Tu corazón enorme es lo que te hace verdaderamente especial.
+        </p>
+      </article>
+
+      <!-- Card 3: Tu Belleza -->
+      <article class="quality-card fade-in-scale stagger-3">
+        <div class="card-icon" aria-hidden="true">✨</div>
+        <h3 class="card-title">Tu Belleza</h3>
+        <p class="card-text">
+          Eres preciosa, no solo por fuera, sino por esa energía tan linda que siempre transmites. 
+          Tu belleza va mucho más allá de lo que el espejo puede reflejar.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Gallery - Momentos                  -->
+  <!-- ============================================ -->
+  <section class="gallery" id="gallery">
+    <div class="section-header fade-in">
+      <span class="section-label">Momentos especiales</span>
+      <h2 class="section-title">Galería de Momentos</h2>
+      <p class="section-subtitle">Porque cada momento contigo es un recuerdo que vale la pena guardar 💕</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Photo 1 - Main photo spanning 2 rows -->
+      <div class="gallery-item fade-in-scale stagger-1" onclick="openLightbox(this)">
+        <img src="images/carol1.png" alt="Carolyna sonriendo con su hermosa sonrisa" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Esa sonrisa que ilumina 🌟</span>
+        </div>
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="gallery-item fade-in-scale stagger-2" onclick="openLightbox(this)">
+        <img src="images/carol2.png" alt="Carolyna luciendo increíble" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Siempre radiante ✨</span>
+        </div>
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="gallery-item fade-in-scale stagger-3" onclick="openLightbox(this)">
+        <img src="images/carol3.png" alt="Carolyna, bella como siempre" loading="lazy">
+        <div class="gallery-overlay">
+          <span class="gallery-overlay-text">Hermosa por dentro y por fuera 💖</span>
+        </div>
+      </div>
+
+      <!-- Placeholder 4 -->
+      <div class="gallery-item gallery-placeholder fade-in-scale stagger-4">
+        <span class="placeholder-icon">📸</span>
+        <span class="placeholder-text">Próximo momento juntos</span>
+      </div>
+
+      <!-- Placeholder 5 -->
+      <div class="gallery-item gallery-placeholder fade-in-scale stagger-5">
+        <span class="placeholder-icon">🌈</span>
+        <span class="placeholder-text">Más recuerdos por crear</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SECTION: Final Message                       -->
+  <!-- ============================================ -->
+  <section class="message" id="message">
+    <!-- Floating decorative hearts -->
+    <span class="floating-heart" style="left: 5%; top: 20%; animation-duration: 6s; font-size: 1.2rem;" aria-hidden="true">💕</span>
+    <span class="floating-heart" style="left: 15%; top: 60%; animation-duration: 8s; animation-delay: 1s; font-size: 1rem;" aria-hidden="true">🌸</span>
+    <span class="floating-heart" style="left: 80%; top: 30%; animation-duration: 7s; animation-delay: 2s; font-size: 1.4rem;" aria-hidden="true">💗</span>
+    <span class="floating-heart" style="left: 90%; top: 70%; animation-duration: 9s; animation-delay: 0.5s; font-size: 1.1rem;" aria-hidden="true">✨</span>
+    <span class="floating-heart" style="left: 50%; top: 80%; animation-duration: 7.5s; animation-delay: 3s; font-size: 1.3rem;" aria-hidden="true">🌷</span>
+    <span class="floating-heart" style="left: 35%; top: 15%; animation-duration: 6.5s; animation-delay: 1.5s; font-size: 0.9rem;" aria-hidden="true">💖</span>
+
+    <div class="message-content fade-in">
+      <div class="message-icon" aria-hidden="true">💖</div>
+
+      <p class="message-text">
+        Nunca olvides lo mucho que vales y lo <span class="emphasis">especial</span> que eres 
+        para las personas que te rodean.
+        <br><br>
+        ¡Espero que este pequeño detalle te haya hecho sonreír hoy, 
+        <span class="emphasis">Carolyna!</span>
+      </p>
+
+      <p class="message-signature">
+        — Con todo el cariño del mundo 🌸
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER                                       -->
+  <!-- ============================================ -->
+  <footer class="footer">
+    <p class="footer-text">
+      Hecho con mucho <span class="footer-heart" aria-hidden="true">❤️</span> cariño para la mejor amiga del mundo
+    </p>
+    <p class="footer-sub">2025 · Un detalle especial para Carolyna</p>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- Lightbox Modal                               -->
+  <!-- ============================================ -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()" role="dialog" aria-label="Visor de imagen">
+    <button class="lightbox-close" onclick="closeLightbox()" aria-label="Cerrar visor">✕</button>
+    <img id="lightbox-img" src="" alt="Imagen ampliada de Carolyna">
+  </div>
+
+  <!-- ============================================ -->
+  <!-- JavaScript                                   -->
+  <!-- ============================================ -->
+  <script>
+    // ---- Intersection Observer for Fade-in Animations ----
+    document.addEventListener('DOMContentLoaded', () => {
+      const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -80px 0px',
+        threshold: 0.1
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      // Observe all animated elements
+      const animatedElements = document.querySelectorAll(
+        '.fade-in, .fade-in-left, .fade-in-right, .fade-in-scale'
+      );
+      animatedElements.forEach(el => observer.observe(el));
+
+      // ---- Generate Floating Particles ----
+      createParticles();
+    });
+
+    // ---- Smooth Scroll to Section ----
+    function scrollToSection(sectionId) {
+      const section = document.getElementById(sectionId);
+      if (section) {
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // ---- Lightbox Functions ----
+    function openLightbox(element) {
+      const img = element.querySelector('img');
+      if (!img) return;
+
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const lightbox = document.getElementById('lightbox');
+      lightbox.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    // Close lightbox with Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // ---- Floating Particles Generator ----
+    function createParticles() {
+      const container = document.getElementById('particles');
+      const colors = [
+        'hsla(350, 65%, 85%, 0.4)',
+        'hsla(270, 50%, 85%, 0.3)',
+        'hsla(25, 80%, 88%, 0.35)',
+        'hsla(45, 85%, 90%, 0.3)',
+        'hsla(350, 55%, 78%, 0.25)',
+        'hsla(160, 40%, 85%, 0.3)'
+      ];
+
+      for (let i = 0; i < 20; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+
+        const size = Math.random() * 12 + 4;
+        const left = Math.random() * 100;
+        const duration = Math.random() * 15 + 10;
+        const delay = Math.random() * 10;
+        const color = colors[Math.floor(Math.random() * colors.length)];
+
+        particle.style.cssText = `
+          width: ${size}px;
+          height: ${size}px;
+          left: ${left}%;
+          background: ${color};
+          animation-duration: ${duration}s;
+          animation-delay: -${delay}s;
+        `;
+
+        container.appendChild(particle);
+      }
+    }
+
+    // ---- Parallax-like effect on Hero blobs ----
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      const hero = document.querySelector('.hero');
+
+      if (scrollY < window.innerHeight) {
+        const blobs = hero.querySelectorAll('.blob');
+        blobs.forEach((blob, index) => {
+          const speed = (index + 1) * 0.05;
+          blob.style.transform = `translateY(${scrollY * speed}px)`;
+        });
+      }
+    }, { passive: true });
+  </script>
+
+</body>
+</html>
